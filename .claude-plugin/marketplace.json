@@ -1,0 +1,17 @@
+{
+  "name": "viral-animation-shorts-marketplace",
+  "owner": {
+    "name": "yapayzekamuhendisiai-bit"
+  },
+  "plugins": [
+    {
+      "name": "viral-animation-shorts",
+      "description": "Data-driven English viral YouTube Shorts animation director skill (5,965 Shorts + 36 transcripts + 36 OpenCV audits + Pixar & Disney 12 Principles + 3-Theme Pitch + 9-Frame Vision Self-QA + 1080x1920 MP4 Render).",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": [
+        "./skills/viral-animation-shorts"
+      ]
+    }
+  ]
+}
